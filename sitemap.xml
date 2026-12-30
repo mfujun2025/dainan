@@ -2,11 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://xn--6krt95a.cn/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
+  <url>
+    <loc>https://xn--6krt95a.cn/news/2026-12-dainan-hangqing-1229.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
     <loc>https://xn--6krt95a.cn/news/2026-12-dainan-lichuan-chengben-1228.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
